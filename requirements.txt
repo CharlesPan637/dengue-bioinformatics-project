@@ -1,0 +1,14 @@
+# Python dependencies for Dengue Virus NS1 Analysis Project
+# Install with: pip install -r requirements.txt
+
+# Biopython - Toolkit for biological computation
+# Provides tools for sequence analysis, alignment, and more
+biopython>=1.81
+
+# Matplotlib - Visualization library
+# Used for creating colorful alignment visualizations
+matplotlib>=3.5.0
+
+# NumPy - Numerical computing library
+# Used for array operations and calculations
+numpy>=1.21.0
